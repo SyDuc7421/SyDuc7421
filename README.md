@@ -59,7 +59,7 @@
 
 | Project | Description | Stack |
 | :-- | :-- | :-- |
-| Ham Duong Cemetery | Cemetery management platform with grave search and real-time GPS routing for visitors | `React` `React Query` `Leaflet` |
+| [Ham Duong Cemetery](https://nghiatranghangduong.tphcm.gov.vn/vi/home) | Cemetery management platform with grave search and real-time GPS routing for visitors | `React` `React Query` `Leaflet` |
 | [land-law-graph-rag](https://github.com/SyDuc7421/land-law-graph-rag) | Graph-based RAG for Vietnamese land law Q&A | `Python` |
 | [rag-chatbot](https://github.com/SyDuc7421/rag-chatbot) · [ui](https://github.com/SyDuc7421/rag-ui-chatbot) | Retrieval-augmented chatbot, API + web client | `Go` `TypeScript` |
 | [claude-clone](https://github.com/SyDuc7421/claude-clone) | Chat UI inspired by Claude | `TypeScript` |
