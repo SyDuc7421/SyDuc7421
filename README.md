@@ -17,7 +17,7 @@
 
 ```txt
 > whoami
-  front-end engineer, 2 years modernizing large-scale enterprise systems,growing into a full-stack developer
+  front-end engineer, 2 years modernizing large-scale enterprise systems, growing into a full-stack developer
 
 > now
   Software Engineer @ TMA Solutions
@@ -79,15 +79,10 @@
 
 ### Activity
 
-<p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=SyDuc7421&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&text_color=8B949E&icon_color=8B949E&title_color=C9D1D9&include_all_commits=true" alt="stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SyDuc7421&layout=compact&hide_border=true&hide_title=true&bg_color=00000000&text_color=8B949E&langs_count=6" alt="languages" />
-</p>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SyDuc7421/SyDuc7421/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SyDuc7421/SyDuc7421/output/snake.svg" />
-  <img src="https://raw.githubusercontent.com/SyDuc7421/SyDuc7421/output/snake.svg" width="100%" alt="contribution snake" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SyDuc7421/SyDuc7421/output/activity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SyDuc7421/SyDuc7421/output/activity.svg" />
+  <img src="https://raw.githubusercontent.com/SyDuc7421/SyDuc7421/output/activity.svg" width="100%" alt="GitHub activity: contributions, streaks and top languages" />
 </picture>
 
 <br/>
