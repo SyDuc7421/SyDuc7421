@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="290" viewBox="0 0 840 290" role="img" aria-label="GitHub activity: 1,032 contributions in the last 12 months">
+<style>
+  text { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace; }
+  .num { font-size: 20px; font-weight: 600; letter-spacing: -0.02em; }
+  .lbl { font-size: 11px; }
+  .bar { transform-box: fill-box; transform-origin: bottom; animation: grow 600ms cubic-bezier(.2,.7,.2,1) both; }
+  .fade { animation: fade 500ms ease-out both; }
+  @keyframes grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+  @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .bar, .fade { animation: none; } }
+</style>
+<g class="fade" style="animation-delay:0ms"><text x="24" y="46" class="num" fill="#24292f">1,032</text><text x="24" y="64" class="lbl" fill="#8c959f">contributions / yr</text></g>
+<g class="fade" style="animation-delay:60ms"><text x="156" y="46" class="num" fill="#24292f">0d</text><text x="156" y="64" class="lbl" fill="#8c959f">current streak</text></g>
+<g class="fade" style="animation-delay:120ms"><text x="288" y="46" class="num" fill="#24292f">11d</text><text x="288" y="64" class="lbl" fill="#8c959f">longest streak</text></g>
+<g class="fade" style="animation-delay:180ms"><text x="420" y="46" class="num" fill="#24292f">335</text><text x="420" y="64" class="lbl" fill="#8c959f">commits</text></g>
+<g class="fade" style="animation-delay:240ms"><text x="552" y="46" class="num" fill="#24292f">37</text><text x="552" y="64" class="lbl" fill="#8c959f">pull requests</text></g>
+<g class="fade" style="animation-delay:300ms"><text x="684" y="46" class="num" fill="#24292f">28</text><text x="684" y="64" class="lbl" fill="#8c959f">repos · 0★</text></g>
+<line x1="24" x2="816" y1="84" y2="84" stroke="#eaeef2" />
+<text x="24" y="100" class="lbl" fill="#8c959f">weekly activity</text>
+<text x="816" y="100" class="lbl" fill="#8c959f" text-anchor="end">peak 184/wk</text>
+<rect class="bar" style="animation-delay:200ms" x="24.00" y="167.22" width="12.00" height="10.78" rx="1.5" fill="#d0d7de"><title>31 contributions</title></rect>
+<rect class="bar" style="animation-delay:212ms" x="39.00" y="172.09" width="12.00" height="5.91" rx="1.5" fill="#d0d7de"><title>17 contributions</title></rect>
+<rect class="bar" style="animation-delay:224ms" x="54.00" y="165.13" width="12.00" height="12.87" rx="1.5" fill="#d0d7de"><title>37 contributions</title></rect>
+<rect class="bar" style="animation-delay:236ms" x="69.00" y="165.48" width="12.00" height="12.52" rx="1.5" fill="#d0d7de"><title>36 contributions</title></rect>
+<rect class="bar" style="animation-delay:248ms" x="84.00" y="176.00" width="12.00" height="2.00" rx="1.5" fill="#d0d7de"><title>0 contributions</title></rect>
+<rect class="bar" style="animation-delay:260ms" x="99.00" y="175.00" width="12.00" height="3.00" rx="1.5" fill="#d0d7de"><title>6 contributions</title></rect>
+<rect class="bar" style="animation-delay:272ms" x="114.00" y="175.00" width="12.00" height="3.00" rx="1.5" fill="#d0d7de"><title>8 contributions</title></rect>
+<rect class="bar" style="animation-delay:284ms" x="129.00" y="174.17" width="12.00" height="3.83" rx="1.5" fill="#d0d7de"><title>11 contributions</title></rect>
+<rect class="bar" style="animation-delay:296ms" x="144.00" y="175.00" width="12.00" height="3.00" rx="1.5" fill="#d0d7de"><title>3 contributions</title></rect>
+<rect class="bar" style="animation-delay:308ms" x="159.00" y="176.00" width="12.00" height="2.00" rx="1.5" fill="#d0d7de"><title>0 contributions</title></rect>
+<rect class="bar" style="animation-delay:320ms" x="174.00" y="176.00" width="12.00" height="2.00" rx="1.5" fill="#d0d7de"><title>0 contributions</title></rect>
+<rect class="bar" style="animation-delay:332ms" x="189.00" y="175.00" width="12.00" height="3.00" rx="1.5" fill="#d0d7de"><title>3 contributions</title></rect>
+<rect class="bar" style="animation-delay:344ms" x="204.00" y="173.83" width="12.00" height="4.17" rx="1.5" fill="#d0d7de"><title>12 contributions</title></rect>
+<rect class="bar" style="animation-delay:356ms" x="219.00" y="173.48" width="12.00" height="4.52" rx="1.5" fill="#d0d7de"><title>13 contributions</title></rect>
+<rect class="bar" style="animation-delay:368ms" x="234.00" y="175.00" width="12.00" height="3.00" rx="1.5" fill="#d0d7de"><title>1 contributions</title></rect>
+<rect class="bar" style="animation-delay:380ms" x="249.00" y="176.00" width="12.00" height="2.00" rx="1.5" fill="#d0d7de"><title>0 contributions</title></rect>
+<rect class="bar" style="animation-delay:392ms" x="264.00" y="175.00" width="12.00" height="3.00" rx="1.5" fill="#d0d7de"><title>8 contributions</title></rect>
+<rect class="bar" style="animation-delay:404ms" x="279.00" y="174.87" width="12.00" height="3.13" rx="1.5" fill="#d0d7de"><title>9 contributions</title></rect>
+<rect class="bar" style="animation-delay:416ms" x="294.00" y="175.00" width="12.00" height="3.00" rx="1.5" fill="#d0d7de"><title>3 contributions</title></rect>
+<rect class="bar" style="animation-delay:428ms" x="309.00" y="175.00" width="12.00" height="3.00" rx="1.5" fill="#d0d7de"><title>5 contributions</title></rect>
+<rect class="bar" style="animation-delay:440ms" x="324.00" y="176.00" width="12.00" height="2.00" rx="1.5" fill="#d0d7de"><title>0 contributions</title></rect>
+<rect class="bar" style="animation-delay:452ms" x="339.00" y="176.00" width="12.00" height="2.00" rx="1.5" fill="#d0d7de"><title>0 contributions</title></rect>
+<rect class="bar" style="animation-delay:464ms" x="354.00" y="175.00" width="12.00" height="3.00" rx="1.5" fill="#d0d7de"><title>5 contributions</title></rect>
+<rect class="bar" style="animation-delay:476ms" x="369.00" y="175.00" width="12.00" height="3.00" rx="1.5" fill="#d0d7de"><title>2 contributions</title></rect>
+<rect class="bar" style="animation-delay:488ms" x="384.00" y="160.26" width="12.00" height="17.74" rx="1.5" fill="#d0d7de"><title>51 contributions</title></rect>
+<rect class="bar" style="animation-delay:500ms" x="399.00" y="170.00" width="12.00" height="8.00" rx="1.5" fill="#d0d7de"><title>23 contributions</title></rect>
+<rect class="bar" style="animation-delay:512ms" x="414.00" y="166.87" width="12.00" height="11.13" rx="1.5" fill="#d0d7de"><title>32 contributions</title></rect>
+<rect class="bar" style="animation-delay:524ms" x="429.00" y="171.74" width="12.00" height="6.26" rx="1.5" fill="#d0d7de"><title>18 contributions</title></rect>
+<rect class="bar" style="animation-delay:536ms" x="444.00" y="166.52" width="12.00" height="11.48" rx="1.5" fill="#d0d7de"><title>33 contributions</title></rect>
+<rect class="bar" style="animation-delay:548ms" x="459.00" y="171.39" width="12.00" height="6.61" rx="1.5" fill="#d0d7de"><title>19 contributions</title></rect>
+<rect class="bar" style="animation-delay:560ms" x="474.00" y="173.48" width="12.00" height="4.52" rx="1.5" fill="#d0d7de"><title>13 contributions</title></rect>
+<rect class="bar" style="animation-delay:572ms" x="489.00" y="176.00" width="12.00" height="2.00" rx="1.5" fill="#d0d7de"><title>0 contributions</title></rect>
+<rect class="bar" style="animation-delay:584ms" x="504.00" y="175.00" width="12.00" height="3.00" rx="1.5" fill="#d0d7de"><title>3 contributions</title></rect>
+<rect class="bar" style="animation-delay:596ms" x="519.00" y="176.00" width="12.00" height="2.00" rx="1.5" fill="#d0d7de"><title>0 contributions</title></rect>
+<rect class="bar" style="animation-delay:608ms" x="534.00" y="175.00" width="12.00" height="3.00" rx="1.5" fill="#d0d7de"><title>7 contributions</title></rect>
+<rect class="bar" style="animation-delay:620ms" x="549.00" y="160.26" width="12.00" height="17.74" rx="1.5" fill="#d0d7de"><title>51 contributions</title></rect>
+<rect class="bar" style="animation-delay:632ms" x="564.00" y="164.09" width="12.00" height="13.91" rx="1.5" fill="#d0d7de"><title>40 contributions</title></rect>
+<rect class="bar" style="animation-delay:644ms" x="579.00" y="176.00" width="12.00" height="2.00" rx="1.5" fill="#d0d7de"><title>0 contributions</title></rect>
+<rect class="bar" style="animation-delay:656ms" x="594.00" y="176.00" width="12.00" height="2.00" rx="1.5" fill="#d0d7de"><title>0 contributions</title></rect>
+<rect class="bar" style="animation-delay:668ms" x="609.00" y="176.00" width="12.00" height="2.00" rx="1.5" fill="#d0d7de"><title>0 contributions</title></rect>
+<rect class="bar" style="animation-delay:680ms" x="624.00" y="176.00" width="12.00" height="2.00" rx="1.5" fill="#d0d7de"><title>0 contributions</title></rect>
+<rect class="bar" style="animation-delay:692ms" x="639.00" y="176.00" width="12.00" height="2.00" rx="1.5" fill="#d0d7de"><title>0 contributions</title></rect>
+<rect class="bar" style="animation-delay:704ms" x="654.00" y="176.00" width="12.00" height="2.00" rx="1.5" fill="#d0d7de"><title>0 contributions</title></rect>
+<rect class="bar" style="animation-delay:716ms" x="669.00" y="173.48" width="12.00" height="4.52" rx="1.5" fill="#d0d7de"><title>13 contributions</title></rect>
+<rect class="bar" style="animation-delay:728ms" x="684.00" y="165.83" width="12.00" height="12.17" rx="1.5" fill="#d0d7de"><title>35 contributions</title></rect>
+<rect class="bar" style="animation-delay:740ms" x="699.00" y="114.00" width="12.00" height="64.00" rx="1.5" fill="#57606a"><title>184 contributions</title></rect>
+<rect class="bar" style="animation-delay:752ms" x="714.00" y="167.22" width="12.00" height="10.78" rx="1.5" fill="#d0d7de"><title>31 contributions</title></rect>
+<rect class="bar" style="animation-delay:764ms" x="729.00" y="164.78" width="12.00" height="13.22" rx="1.5" fill="#d0d7de"><title>38 contributions</title></rect>
+<rect class="bar" style="animation-delay:776ms" x="744.00" y="169.65" width="12.00" height="8.35" rx="1.5" fill="#d0d7de"><title>24 contributions</title></rect>
+<rect class="bar" style="animation-delay:788ms" x="759.00" y="146.00" width="12.00" height="32.00" rx="1.5" fill="#57606a"><title>92 contributions</title></rect>
+<rect class="bar" style="animation-delay:800ms" x="774.00" y="156.43" width="12.00" height="21.57" rx="1.5" fill="#d0d7de"><title>62 contributions</title></rect>
+<rect class="bar" style="animation-delay:812ms" x="789.00" y="171.04" width="12.00" height="6.96" rx="1.5" fill="#d0d7de"><title>20 contributions</title></rect>
+<rect class="bar" style="animation-delay:824ms" x="804.00" y="166.52" width="12.00" height="11.48" rx="1.5" fill="#d0d7de"><title>33 contributions</title></rect>
+<text x="24" y="194" class="lbl" fill="#8c959f">Dec 2025</text>
+<text x="816" y="194" class="lbl" fill="#8c959f" text-anchor="end">Dec 2026</text>
+<text x="24" y="234" class="lbl" fill="#8c959f">languages</text>
+<clipPath id="lc"><rect x="24" y="244" width="792" height="6" rx="3" /></clipPath><g clip-path="url(#lc)">
+<rect x="24.00" y="244" width="391.94" height="6" fill="#24292f" />
+<rect x="417.94" y="244" width="214.04" height="6" fill="#57606a" />
+<rect x="633.99" y="244" width="131.58" height="6" fill="#8c959f" />
+<rect x="767.57" y="244" width="38.63" height="6" fill="#afb8c1" />
+<rect x="808.20" y="244" width="7.80" height="6" fill="#d0d7de" />
+</g>
+<rect x="24" y="258" width="8" height="8" rx="2" fill="#24292f" /><text x="38" y="266" class="lbl" fill="#57606a">TypeScript 49.7%</text>
+<rect x="165.6" y="258" width="8" height="8" rx="2" fill="#57606a" /><text x="179.6" y="266" class="lbl" fill="#57606a">Go 27.3%</text>
+<rect x="254.39999999999998" y="258" width="8" height="8" rx="2" fill="#8c959f" /><text x="268.4" y="266" class="lbl" fill="#57606a">Python 16.9%</text>
+<rect x="369.59999999999997" y="258" width="8" height="8" rx="2" fill="#afb8c1" /><text x="383.59999999999997" y="266" class="lbl" fill="#57606a">JavaScript 5.1%</text>
+<rect x="504.59999999999997" y="258" width="8" height="8" rx="2" fill="#d0d7de" /><text x="518.5999999999999" y="266" class="lbl" fill="#57606a">Other 1.0%</text>
+</svg>
